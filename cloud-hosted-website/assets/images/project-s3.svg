@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="880" height="500" role="img" aria-labelledby="t-s3-eng">
+  <title id="t-s3-eng">Cloud-Hosted Website Amazon S3 deployment architecture</title>
+  <defs>
+    <pattern id="grid-s3e" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#2D3E4F" stroke-width="0.65"/>
+    </pattern>
+  </defs>
+  <!-- Selective navy technical surface -->
+  <rect width="880" height="500" fill="#202D3A"/>
+  <rect width="880" height="500" fill="url(#grid-s3e)" opacity="0.65"/>
+
+  <line x1="48" y1="68" x2="832" y2="68" stroke="#344658" stroke-width="1"/>
+  <line x1="48" y1="432" x2="832" y2="432" stroke="#344658" stroke-width="1"/>
+
+  <text x="48" y="48" fill="#A8BACB" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.6">ARCH / S3-STATIC-DEPLOYMENT</text>
+  <text x="832" y="48" text-anchor="end" fill="#DCE5EB" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.4">FIG. 01</text>
+
+  <!-- Connection paths -->
+  <line x1="234" y1="250" x2="316" y2="250" stroke="#DCE5EB" stroke-width="1.4"/>
+  <polygon points="316,250 307,245 307,255" fill="#DCE5EB"/>
+  <line x1="564" y1="250" x2="646" y2="250" stroke="#7A97B2" stroke-width="1.3" stroke-dasharray="5 5"/>
+  <polygon points="646,250 637,245 637,255" fill="#7A97B2"/>
+
+  <!-- Node 1: Browser -->
+  <g transform="translate(64,186)">
+    <rect width="170" height="128" fill="#263645" stroke="#42586D" stroke-width="1"/>
+    <text x="20" y="28" fill="#8FA8BF" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="10" letter-spacing="1.2">CLIENT</text>
+    <line x1="20" y1="42" x2="150" y2="42" stroke="#344658" stroke-width="1"/>
+    <text x="20" y="72" fill="#F6F5F1" font-family="Manrope, Inter, sans-serif" font-size="15" font-weight="600">Web Browser</text>
+    <text x="20" y="96" fill="#A8BACB" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="10.5">GET /index.html</text>
+  </g>
+
+  <!-- Node 2: S3 Origin -->
+  <g transform="translate(316,144)">
+    <rect width="248" height="212" fill="#FFFFFF" stroke="#577A9A" stroke-width="1.6"/>
+    <rect width="248" height="4" fill="#577A9A"/>
+    <text x="22" y="32" fill="#577A9A" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="10" letter-spacing="1.3">AMAZON S3 BUCKET</text>
+    <line x1="22" y1="46" x2="226" y2="46" stroke="#E2E5E2" stroke-width="1"/>
+    <text x="22" y="74" fill="#292D30" font-family="Manrope, Inter, sans-serif" font-size="16" font-weight="700">Static Website Host</text>
+
+    <rect x="22" y="94" width="204" height="26" fill="#F6F5F1" stroke="#D6D8D5" stroke-width="0.9"/>
+    <text x="34" y="111" fill="#292D30" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11">index.html</text>
+    <rect x="22" y="128" width="204" height="26" fill="#F6F5F1" stroke="#D6D8D5" stroke-width="0.9"/>
+    <text x="34" y="145" fill="#292D30" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11">style.css</text>
+    <rect x="22" y="162" width="204" height="26" fill="#F6F5F1" stroke="#D6D8D5" stroke-width="0.9"/>
+    <text x="34" y="179" fill="#292D30" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11">script.js + assets/</text>
+  </g>
+
+  <!-- Node 3: Policy -->
+  <g transform="translate(646,186)">
+    <rect width="170" height="128" fill="#263645" stroke="#42586D" stroke-width="1"/>
+    <text x="20" y="28" fill="#8FA8BF" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="10" letter-spacing="1.2">POLICY</text>
+    <line x1="20" y1="42" x2="150" y2="42" stroke="#344658" stroke-width="1"/>
+    <text x="20" y="72" fill="#F6F5F1" font-family="Manrope, Inter, sans-serif" font-size="15" font-weight="600">Bucket Access</text>
+    <text x="20" y="96" fill="#A8BACB" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="10.5">s3:GetObject</text>
+  </g>
+
+  <text x="48" y="462" fill="#8FA8BF" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="1.1">HTML / CSS / JAVASCRIPT / AWS S3</text>
+  <text x="832" y="462" text-anchor="end" fill="#A8BACB" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="10.5">NO SERVER · NO BUILD STEP</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="880" height="500" role="img" aria-labelledby="t-aegis-eng">
+  <title id="t-aegis-eng">Aegis-TRACE collaborative AI cybersecurity conceptual topology</title>
+  <defs>
+    <pattern id="grid-aegise" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#DDE0DC" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect width="880" height="500" fill="#EDEEEB"/>
+  <rect width="880" height="500" fill="url(#grid-aegise)" opacity="0.65"/>
+
+  <line x1="48" y1="68" x2="832" y2="68" stroke="#D6D8D5" stroke-width="1"/>
+  <line x1="48" y1="432" x2="832" y2="432" stroke="#D6D8D5" stroke-width="1"/>
+
+  <text x="48" y="48" fill="#737A80" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.6">SECURITY / AEGIS-TRACE</text>
+  <text x="832" y="48" text-anchor="end" fill="#577A9A" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.4">FIG. 03</text>
+
+  <!-- Detection perimeter rings -->
+  <circle cx="440" cy="250" r="134" fill="none" stroke="#D6D8D5" stroke-width="1" stroke-dasharray="4 6"/>
+  <circle cx="440" cy="250" r="88" fill="none" stroke="#577A9A" stroke-width="1.2" stroke-opacity="0.5"/>
+  <circle cx="440" cy="250" r="48" fill="#202D3A"/>
+
+  <!-- Minimal shield mark -->
+  <path d="M440 227 L458 235 V250 C458 261 450 269 440 273 C430 269 422 261 422 250 V235 Z" fill="none" stroke="#DCE5EB" stroke-width="1.7" stroke-linejoin="round"/>
+  <circle cx="440" cy="249" r="3" fill="#DCE5EB"/>
+
+  <!-- Connectors -->
+  <line x1="440" y1="202" x2="440" y2="116" stroke="#577A9A" stroke-width="1.1"/>
+  <line x1="488" y1="250" x2="626" y2="192" stroke="#8FA0B0" stroke-width="1.1"/>
+  <line x1="488" y1="250" x2="626" y2="308" stroke="#8FA0B0" stroke-width="1.1"/>
+  <line x1="392" y1="250" x2="254" y2="192" stroke="#8FA0B0" stroke-width="1.1"/>
+  <line x1="392" y1="250" x2="254" y2="308" stroke="#8FA0B0" stroke-width="1.1"/>
+
+  <rect x="134" y="170" width="120" height="44" fill="#FFFFFF" stroke="#D6D8D5" stroke-width="1"/>
+  <text x="194" y="196" text-anchor="middle" fill="#292D30" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="10" letter-spacing="0.8">EVENT LOGS</text>
+
+  <rect x="134" y="286" width="120" height="44" fill="#FFFFFF" stroke="#D6D8D5" stroke-width="1"/>
+  <text x="194" y="312" text-anchor="middle" fill="#292D30" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="10" letter-spacing="0.8">NET TRACE</text>
+
+  <rect x="626" y="170" width="120" height="44" fill="#FFFFFF" stroke="#D6D8D5" stroke-width="1"/>
+  <text x="686" y="196" text-anchor="middle" fill="#292D30" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="10" letter-spacing="0.8">ANALYSIS</text>
+
+  <rect x="626" y="286" width="120" height="44" fill="#FFFFFF" stroke="#D6D8D5" stroke-width="1"/>
+  <text x="686" y="312" text-anchor="middle" fill="#292D30" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="10" letter-spacing="0.8">RESPONSE</text>
+
+  <circle cx="440" cy="116" r="4" fill="#577A9A"/>
+
+  <text x="48" y="462" fill="#737A80" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="1.1">COLLABORATIVE AI CYBERSECURITY</text>
+  <text x="832" y="462" text-anchor="end" fill="#737A80" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="10.5">CONCEPTUAL VIEW</text>
+</svg>
